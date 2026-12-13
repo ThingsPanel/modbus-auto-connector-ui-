@@ -42,5 +42,11 @@
     "last 2 versions",
     "not dead",
     "not ie 11"
-  ]
+  ],
+  "overrides": {
+    "webpack-dev-middleware": "7.4.6"
+  },
+  "resolutions": {
+    "webpack-dev-middleware": "7.4.6"
+  }
 }
